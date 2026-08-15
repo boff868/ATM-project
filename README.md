@@ -40,3 +40,7 @@ Or open the project in IntelliJ IDEA and run `src/Main.java`.
 ## Notes
 
 This project stores account data in memory. Data is reset when the program exits, so it is best treated as a Java OOP and console-interaction practice project rather than a production banking system.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
