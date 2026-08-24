@@ -21,6 +21,12 @@ src/
     Account.java         # Account data class
 ```
 
+The dependency direction is intentionally small and explicit:
+
+```text
+Main (entry point) -> ATM (application/controller) -> Account (domain model)
+```
+
 ## Requirements
 
 - JDK 21, as configured in the IntelliJ project files
@@ -31,9 +37,11 @@ src/
 From the repository root:
 
 ```bash
-javac -encoding UTF-8 -d out src/Main.java src/MainSrc/*.java
-java -cp out Main
+make run
 ```
+
+Use `make check` for a compilation-only verification. GitHub Actions runs the
+same command for every push and pull request.
 
 Or open the project in IntelliJ IDEA and run `src/Main.java`.
 
